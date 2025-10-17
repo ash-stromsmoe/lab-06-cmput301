@@ -67,12 +67,16 @@ public class CityListTest {
         cityList.add(city1);
         cityList.add(city2);
         cityList.delete(city1);
-
     }
 
     @Test
     void testCountCities() {
-
+        CityList cityList = mockCityList();
+        City city1 = new City("Edmonton","Alberta");
+        City city2 = new City("Vancouver", "British Columbia");
+        cityList.add(city1);
+        cityList.add(city2);
+        assertEquals(2, cityList.countCities());
     }
 
 }

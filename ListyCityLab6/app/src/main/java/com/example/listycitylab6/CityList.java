@@ -64,7 +64,7 @@ public class CityList {
      * Integer representing the number of cities
      */
     public int countCities() {
-        return 1;
+        return cities.size()-1;
     }
 
 
